@@ -553,7 +553,7 @@ Starke Marken folgen einer klaren Leitidee. Sie verbindet Produkt, Service, Kult
 
 IKEA verkauft nicht nur Möbel. Die Marke will einen besseren Alltag für die vielen Menschen ermöglichen. Diese Idee verbindet Preis, Design, Logistik, Selbstaufbau und Nachhaltigkeit. Patek Philippe steht nicht nur für Uhren, sondern für die Verantwortung, etwas Wertvolles an die nächste Generation weiterzugeben.
 
-Moderne Strategie beginnt deshalb nicht beim Briefing. Sie beginnt mit der Entscheidung, welche Rolle ein Unternehmen künftig im Leben der Menschen spielen will. Diese Idee muss im gesamten Unternehmen wirksam werden und im Alltag gelebt werden.
+Moderne Strategie beginnt deshalb nicht beim Briefing. Sie beginnt mit der Entscheidung, welche Rolle ein Unternehmen künftig im Leben der Menschen spielen will. Diese Idee muss im gesamten Unternehmen wirksam werden und auch im Alltag gelebt werden.
 
 ## Wie ich arbeite
 
