@@ -45,13 +45,15 @@ Logo-Alternativtext: Bodo Schiefer — Marke & Wachstum
 
 # Mehr Wirkung schafft *Wachstum*.
 
-In Ihren bestehenden Produkten und Dienstleistungen steckt häufig mehr Geschäft, als Sie heute bereits damit realisieren. Oft braucht es dafür aber einen anderen Blick auf das eigene Unternehmen, den Markt und die Kunden. Einen unabhängigen und unvoreingenommenen Blick von außen, der auch größere Zusammenhänge sichtbar macht.
+In Ihren bestehenden Produkten und Dienstleistungen steckt häufig mehr Geschäft, als Sie heute bereits damit realisieren. Oft braucht es dafür aber einen anderen Blick auf das eigene Unternehmen, den Markt und die Kunden. Einen unabhängigen und unvoreingenommenen Blick von außen, der größere Zusammenhänge sichtbar machen kann.
 
-Mitunter erkennen Ihre Kunden den besonderen Wert Ihres Angebots noch nicht vollständig. Vielleicht könnten Sie sich deutlicher vom Wettbewerb unterscheiden. Oder es gibt interessante Kundengruppen, die Sie bisher noch gar nicht erreichen.
+Vielleicht erkennen Ihre Kunden den besonderen Wert Ihres Angebots noch nicht vollständig. Oder Sie könnten sich deutlicher vom Wettbewerb unterscheiden. Oder es gibt interessante Kundengruppen, die Sie bisher noch gar nicht erreichen.
 
 Genau hier setze ich an. Ich betrachte Ihr Angebot konsequent aus der Perspektive Ihrer Kunden, erkenne zusätzliche Geschäftschancen und entwickle Lösungen, die sich im Unternehmen tatsächlich umsetzen lassen.
 
-**Aus eigener Führungs- und Ergebnisverantwortung weiß ich, worauf es ankommt: Kundenbedürfnisse, unternehmerische Ziele und operative Möglichkeiten miteinander zu verbinden.** Denn nur wenn diese Perspektiven zusammenpassen, können aus guten Ideen wirksame Lösungen werden.
+**Aus eigener Führungs- und Ergebnisverantwortung weiß ich, worauf es ankommt: Kundenbedürfnisse, unternehmerische Ziele und operative Möglichkeiten miteinander zu verbinden.**
+
+Denn nur wenn diese Perspektiven zusammenpassen, können aus guten Ideen wirksame Lösungen werden.
 
 **Für mehr Schlagkraft im Markt.**
 
