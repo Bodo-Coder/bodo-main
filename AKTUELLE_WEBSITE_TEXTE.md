@@ -45,7 +45,9 @@ Logo-Alternativtext: Bodo Schiefer — Marke & Wachstum
 
 # Mehr Wirkung schafft *Wachstum*.
 
-In Ihren bestehenden Produkten und Dienstleistungen steckt häufig mehr Geschäft, als Sie heute bereits damit realisieren. Oft braucht es dafür aber einen anderen Blick auf das eigene Unternehmen, den Markt und die Kunden. Einen unabhängigen und unvoreingenommenen Blick von außen, der größere Zusammenhänge sichtbar machen kann.
+In Ihren bestehenden Produkten und Dienstleistungen steckt häufig mehr Geschäft, als Sie heute bereits damit realisieren.
+
+Oft braucht es dafür aber einen anderen Blick auf das eigene Unternehmen, den Markt und die Kunden. Einen unabhängigen und unvoreingenommenen Blick von außen, der größere Zusammenhänge sichtbar machen kann.
 
 Vielleicht erkennen Ihre Kunden den besonderen Wert Ihres Angebots noch nicht vollständig. Oder Sie könnten sich deutlicher vom Wettbewerb unterscheiden. Oder es gibt interessante Kundengruppen, die Sie bisher noch gar nicht erreichen.
 
