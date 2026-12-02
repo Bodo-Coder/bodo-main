@@ -193,11 +193,12 @@
   .ai-position{background:var(--paper-2)}
   .ai-position-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr);column-gap:clamp(40px,6vw,84px);row-gap:32px;align-items:start}
   .ai-position .sec-head{max-width:none;margin-bottom:0}
-  .ai-position-media{width:100%;margin-top:clamp(48px,6vw,88px)}
+  .ai-position-media{width:120%;max-width:none;margin-top:0;justify-self:end;align-self:end}
   .ai-position-media img{display:block;width:100%;height:auto}
   .ai-position-wide-copy{grid-column:1 / -1;display:grid;gap:20px}
   .ai-position-wide-copy p{margin:0;font-size:1.12rem;color:var(--ink-soft)}
   .ai-position-emphasis{font-weight:700}
+  @media(min-width:1021px){.ai-position-media{transform:translateY(calc(3.7% - 5px))}}
   #leistungen,#ergebnisse{scroll-margin-top:0}
   @media(min-width:881px) and (max-width:1020px){.ai-position-grid{grid-template-columns:1fr;row-gap:32px}.ai-position-media{max-width:430px;margin-top:20px;justify-self:end}}
   @media(max-width:880px){#markenfuehrung,#ki-als-werkzeug{display:none}}
