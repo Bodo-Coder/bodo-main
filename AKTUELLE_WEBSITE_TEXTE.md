@@ -28,7 +28,7 @@ Die Reihenfolge entspricht der Desktop-Ansicht mit einer Ausnahme: Nach den **Au
 
 ## Header und Navigation
 
-Logo-Alternativtext: Bodo Schiefer — Marke & Wachstum
+Logo-Alternativtext: Marke & Wachstum
 
 1. Erfolge
 2. Angebote
@@ -907,7 +907,7 @@ CTA: **Jetzt Kontakt aufnehmen**
 
 **Seitentitel:** Impressum — Bodo Schiefer | Marke & Wachstum
 
-**Meta-Beschreibung:** Impressum von Bodo Schiefer – BS | Marke & Wachstum, Düsseldorf. Angaben gemäß § 5 DDG.
+**Meta-Beschreibung:** Impressum von Bodo Schiefer – Marke & Wachstum, Düsseldorf. Angaben gemäß § 5 DDG.
 
 **Obere Navigationszeile:** Impressum
 
@@ -916,7 +916,7 @@ CTA: **Jetzt Kontakt aufnehmen**
 ## Angaben gemäß § 5 DDG
 
 Bodo Schiefer<br>
-BS | Marke & Wachstum<br>
+Marke & Wachstum<br>
 Niederrheinstraße 14 B<br>
 40474 Düsseldorf<br>
 Deutschland
@@ -928,7 +928,7 @@ E-Mail: bs@marke-wachstum.de
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
 Bodo Schiefer<br>
-BS | Marke & Wachstum<br>
+Marke & Wachstum<br>
 Niederrheinstraße 14 B<br>
 40474 Düsseldorf<br>
 Deutschland
@@ -951,7 +951,7 @@ Die auf dieser Website erstellten Inhalte und Werke unterliegen dem deutschen Ur
 
 **Seitentitel:** Datenschutzerklärung — Bodo Schiefer | Marke & Wachstum
 
-**Meta-Beschreibung:** Datenschutzerklärung von Bodo Schiefer – BS | Marke & Wachstum. Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO.
+**Meta-Beschreibung:** Datenschutzerklärung von Bodo Schiefer – Marke & Wachstum. Informationen zur Verarbeitung personenbezogener Daten gemäß DSGVO.
 
 **Obere Navigationszeile:** Datenschutz
 
@@ -964,7 +964,7 @@ Informationen zur Verarbeitung personenbezogener Daten gemäß Art. 13 DSGVO.
 Verantwortlich für die Datenverarbeitung auf dieser Website ist:
 
 Bodo Schiefer<br>
-BS | Marke & Wachstum<br>
+Marke & Wachstum<br>
 Niederrheinstraße 14 B<br>
 40474 Düsseldorf<br>
 Deutschland<br>
