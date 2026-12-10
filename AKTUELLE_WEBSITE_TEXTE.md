@@ -651,7 +651,7 @@ CTA: **Jetzt Kontakt aufnehmen**
 
 ## Footer
 
-Logo-Alternativtext: Bodo Schiefer — Marke & Wachstum
+Logo-Alternativtext: Marke & Wachstum
 
 Neue Geschäftschancen erkennen, Angebote überzeugend positionieren und Wachstum ermöglichen.<br>
 Für Geschäftsführungen, Marketingverantwortliche und Gründerteams.
@@ -1016,7 +1016,7 @@ Diese Datenschutzerklärung wird angepasst, sobald sich die Datenverarbeitung au
 
 ## Gemeinsamer Footer der Unterseiten
 
-Logo-Alternativtext: Bodo Schiefer — Marke & Wachstum
+Logo-Alternativtext: Marke & Wachstum
 
 Neue Geschäftschancen erkennen, Angebote überzeugend positionieren und Wachstum ermöglichen.<br>
 Für Geschäftsführungen, Marketingverantwortliche und Gründerteams.
