@@ -223,15 +223,19 @@
   /* CALL REASONS */
   .call-reasons{background:var(--paper-2)}
   .call-reasons-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-  .call-reason{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr auto;grid-template-areas:"num" "heading" "body" "topic";gap:16px;align-content:stretch;height:100%;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:40px 38px;transition:transform .25s,box-shadow .25s}
+  .call-reason{display:grid;grid-template-columns:minmax(0,1fr) 32px;grid-template-rows:auto auto auto auto;grid-template-areas:"num toggle" "heading heading" "body body" "topic topic";gap:16px;align-content:stretch;height:100%;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:40px 38px;transition:transform .25s,box-shadow .25s}
   .call-reason:hover{transform:translateY(-4px);box-shadow:0 24px 50px -28px rgba(13,27,42,.25)}
   .call-reason .num{grid-area:num;padding-top:0;color:var(--accent);font-family:var(--sans);font-size:1.3rem;font-weight:700;font-style:normal;letter-spacing:0;line-height:1.2}
   .call-reason-topic{grid-area:topic;align-self:end;justify-self:start;margin:0;color:var(--blue);font-family:var(--sans);font-size:.76rem;font-weight:700;letter-spacing:.075em;line-height:1.25;text-align:left;text-transform:uppercase;transition:color .25s ease}
   @media(hover:hover) and (pointer:fine){.call-reason:hover .call-reason-topic{color:var(--accent)}}
   .call-reason h3{grid-area:heading;min-width:0;font-family:var(--serif);font-size:clamp(1.32rem,2.05vw,1.68rem);font-weight:500;line-height:1.18;letter-spacing:-.012em;color:var(--blue)}
-  .call-reason-toggle{display:none}
-  .call-reason-body{grid-area:body;min-width:0;max-width:62ch}
+  .call-reason-toggle{display:flex;grid-area:toggle;align-self:start;justify-self:end;align-items:center;justify-content:center;width:32px;height:32px;margin:-3px -4px 0 0;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:1.55rem;line-height:1;cursor:pointer}
+  .call-reason-toggle span{display:block;transition:transform .3s}
+  .call-reason.open .call-reason-toggle span{transform:rotate(45deg)}
+  .call-reason-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:50%}
+  .call-reason-body{grid-area:body;min-width:0;max-width:62ch;max-height:0;overflow:hidden;opacity:0;transition:max-height .35s ease,opacity .2s ease}
   .call-reason-body p{margin:0;color:var(--ink-soft);font-size:.96rem;line-height:1.55}
+  .call-reason.open .call-reason-body{max-height:50rem;opacity:1}
   @media(max-width:760px){.call-reasons-grid{grid-template-columns:1fr;gap:12px;background:transparent;border:0;border-radius:0}.call-reason{grid-template-columns:34px minmax(0,1fr) 32px;grid-template-rows:auto auto auto;grid-template-areas:"num heading toggle" "num topic topic" "num body body";column-gap:16px;row-gap:0;align-content:start;height:auto;border:1px solid var(--line);border-radius:16px;padding:28px 24px}.call-reason.open{grid-template-areas:"num heading toggle" "num body body" "num topic topic"}.call-reason .num{padding-top:.1rem}.call-reason-topic{display:block;align-self:start;justify-self:start;margin:10px 0 0;color:var(--accent)}.call-reason.open .call-reason-topic{margin-top:16px}.call-reason h3{font-size:clamp(1.3rem,5.8vw,1.56rem)}.call-reason-toggle{display:flex;grid-area:toggle;align-self:start;align-items:center;justify-content:center;width:32px;height:32px;margin:-3px -4px 0 0;padding:0;border:0;background:none;color:var(--accent);font:inherit;font-size:1.55rem;line-height:1;cursor:pointer}.call-reason-toggle span{display:block;transition:transform .3s}.call-reason.open .call-reason-toggle span{transform:rotate(45deg)}.call-reason-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:50%}.call-reason-body{max-height:0;overflow:hidden;opacity:0;transition:max-height .35s ease,opacity .2s ease}.call-reason-body p{padding-top:10px;font-size:.93rem;line-height:1.52}.call-reason.open .call-reason-body{max-height:50rem;opacity:1}}
   @media(max-width:375px){.call-reasons .wrap{padding:0 20px}.call-reason{grid-template-columns:28px minmax(0,1fr) 28px;column-gap:10px;padding:24px 20px}.call-reason-toggle{width:28px;height:28px;font-size:1.4rem}}
   @media(max-width:340px){.call-reasons .wrap{padding:0 16px}.call-reason{grid-template-columns:26px minmax(0,1fr) 28px;column-gap:8px;padding:20px 12px}.call-reason-topic{letter-spacing:.02em}}
@@ -864,7 +868,7 @@
       <h3 class="offer-group-title" id="offer-group-growth">Wachstum und Geschäftsentwicklung</h3>
       <div class="offer-acc">
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-check" type="button" aria-expanded="false" aria-controls="offer-body-growth-check"><span class="offer-head-copy"><span class="offer-title">Wachstumspotenzial-Check</span><em class="offer-question">Wie können wir mit unserem bestehenden Geschäft zusätzliche Umsatzpotenziale erschließen?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 3 bis 4 Wochen">ca. 3–4 Wochen</span><span aria-label="Festpreis netto: 6.900 Euro">6.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-check" type="button" aria-expanded="false" aria-controls="offer-body-growth-check"><span class="offer-head-copy"><span class="offer-title">Wachstumspotenzial-Check</span><em class="offer-question">„Wie können wir mit unserem bestehenden Geschäft zusätzliche Umsatzpotenziale erschließen?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 3 bis 4 Wochen">ca. 3–4 Wochen</span><span aria-label="Festpreis netto: 6.900 Euro">6.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-growth-check" role="region" aria-labelledby="offer-button-growth-check" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Sie vermuten zusätzliches Geschäftspotenzial in einem bestimmten Bereich Ihres Unternehmens. Vielleicht nutzen Ihre Bestandskunden nur einen Teil Ihres Leistungsangebots. Oder ein bestehendes Produkt könnte auch für weitere Kundengruppen interessant sein. Doch wie lassen sich diese Chancen konkret erschließen?</p></div>
@@ -877,7 +881,7 @@
         </article>
 
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-strategy" type="button" aria-expanded="false" aria-controls="offer-body-growth-strategy"><span class="offer-head-copy"><span class="offer-title">Wachstumsstrategie</span><em class="offer-question">Wo liegen unsere aussichtsreichsten Wachstumsmöglichkeiten und welche strategischen Prioritäten sollten wir setzen?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 5 bis 6 Wochen">ca. 5–6 Wochen</span><span aria-label="Festpreis netto: 15.900 Euro">15.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-strategy" type="button" aria-expanded="false" aria-controls="offer-body-growth-strategy"><span class="offer-head-copy"><span class="offer-title">Wachstumsstrategie</span><em class="offer-question">„Wo liegen unsere aussichtsreichsten Wachstumsmöglichkeiten und welche strategischen Prioritäten sollten wir setzen?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 5 bis 6 Wochen">ca. 5–6 Wochen</span><span aria-label="Festpreis netto: 15.900 Euro">15.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-growth-strategy" role="region" aria-labelledby="offer-button-growth-strategy" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Sie möchten Ihr Geschäft weiterentwickeln, wissen aber noch nicht, wo die größten Chancen liegen. Sollten Sie stärker auf bestehende Kunden setzen, neue Zielgruppen erschließen oder Ihr Leistungsportfolio erweitern? Vielleicht entwickeln sich einzelne Geschäftsfelder bereits erfolgreich, während andere stagnieren. Ihnen fehlt eine klare Grundlage, um die richtigen Wachstumsentscheidungen zu treffen.</p></div>
@@ -893,7 +897,7 @@
       </div>
       <div class="offer-acc offer-acc-growth-wide">
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-development" type="button" aria-expanded="false" aria-controls="offer-body-growth-development"><span class="offer-head-copy"><span class="offer-title">Wachstumsentwicklung</span><em class="offer-question">Wie entwickeln wir aus einer Geschäftschance ein tragfähiges Wachstumsvorhaben und bringen es in die Umsetzung?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 8 bis 10 Wochen">ca. 8–10 Wochen</span><span aria-label="Festpreis netto: 29.900 Euro">29.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-growth-development" type="button" aria-expanded="false" aria-controls="offer-body-growth-development"><span class="offer-head-copy"><span class="offer-title">Wachstumsentwicklung</span><em class="offer-question">„Wie entwickeln wir aus einer Geschäftschance ein tragfähiges Wachstumsvorhaben und bringen es in die Umsetzung?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 8 bis 10 Wochen">ca. 8–10 Wochen</span><span aria-label="Festpreis netto: 29.900 Euro">29.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-growth-development" role="region" aria-labelledby="offer-button-growth-development" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Sie sehen neue Geschäftsmöglichkeiten, aber der Weg zu ihrer Realisierung ist noch unklar. Vielleicht möchten Sie aus vorhandenen Kompetenzen ein neues Leistungsangebot entwickeln. Oder Sie sehen Potenzial in einem bislang wenig erschlossenen Kundensegment, für das Ihnen noch das passende Geschäftsmodell fehlt.</p></div>
@@ -911,7 +915,7 @@
       <h3 class="offer-group-title" id="offer-group-positioning">Marktpositionierung und Markteintritt</h3>
       <div class="offer-acc">
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-positioning-check" type="button" aria-expanded="false" aria-controls="offer-body-positioning-check"><span class="offer-head-copy"><span class="offer-title">Positionierungs-Check</span><em class="offer-question">Wie können wir den besonderen Kundennutzen unseres bestehenden Angebots überzeugender herausarbeiten?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 3 bis 4 Wochen">ca. 3–4 Wochen</span><span aria-label="Festpreis netto: 6.900 Euro">6.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-positioning-check" type="button" aria-expanded="false" aria-controls="offer-body-positioning-check"><span class="offer-head-copy"><span class="offer-title">Positionierungs-Check</span><em class="offer-question">„Wie können wir den besonderen Kundennutzen unseres bestehenden Angebots überzeugender herausarbeiten?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 3 bis 4 Wochen">ca. 3–4 Wochen</span><span aria-label="Festpreis netto: 6.900 Euro">6.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-positioning-check" role="region" aria-labelledby="offer-button-positioning-check" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Sie sind von der Qualität Ihres Produkts oder Ihrer Dienstleistung überzeugt. Doch potenzielle Kunden erkennen den Unterschied zum Wettbewerb nicht ausreichend. Vielleicht stehen in Ihrer Kommunikation technische Eigenschaften im Vordergrund, während die für Kunden entscheidenden Vorteile zu kurz kommen. Oder Ihr Angebot wird vor allem über den Preis verglichen, obwohl es deutlich mehr zu bieten hat.</p></div>
@@ -924,7 +928,7 @@
         </article>
 
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-positioning-strategy" type="button" aria-expanded="false" aria-controls="offer-body-positioning-strategy"><span class="offer-head-copy"><span class="offer-title">Marktpositionierungsstrategie</span><em class="offer-question">Wie müssen wir unsere Marke, unser Leistungsportfolio oder unseren Geschäftsbereich positionieren, um uns überzeugend vom Wettbewerb zu differenzieren?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 5 bis 6 Wochen">ca. 5–6 Wochen</span><span aria-label="Festpreis netto: 15.900 Euro">15.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-positioning-strategy" type="button" aria-expanded="false" aria-controls="offer-body-positioning-strategy"><span class="offer-head-copy"><span class="offer-title">Marktpositionierungsstrategie</span><em class="offer-question">„Wie müssen wir unsere Marke, unser Leistungsportfolio oder unseren Geschäftsbereich positionieren, um uns überzeugend vom Wettbewerb zu differenzieren?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 5 bis 6 Wochen">ca. 5–6 Wochen</span><span aria-label="Festpreis netto: 15.900 Euro">15.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-positioning-strategy" role="region" aria-labelledby="offer-button-positioning-strategy" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Ihre bisherige Marktpositionierung trägt nicht mehr ausreichend. Vielleicht haben sich die Bedürfnisse Ihrer Kunden verändert oder neue Wettbewerber setzen andere Maßstäbe. Vielleicht hat sich Ihr Leistungsportfolio über die Jahre weiterentwickelt, ohne dass Ihre Positionierung mitgewachsen ist. Sie benötigen eine klare strategische Ausrichtung, die Ihre Stärken mit den Erwartungen Ihrer Kunden verbindet.</p></div>
@@ -937,7 +941,7 @@
         </article>
 
         <article class="offer-item">
-          <h4 class="offer-name"><button class="offer-head" id="offer-button-market-entry" type="button" aria-expanded="false" aria-controls="offer-body-market-entry"><span class="offer-head-copy"><span class="offer-title">Positionierung und Markteintritt</span><em class="offer-question">Wie können wir ein bereits definiertes Angebot erfolgreich in einem neuen Markt oder bei einer neuen Zielgruppe etablieren?</em><span class="offer-summary"><span aria-label="Laufzeit: circa 8 bis 10 Wochen">ca. 8–10 Wochen</span><span aria-label="Festpreis netto: 29.900 Euro">29.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
+          <h4 class="offer-name"><button class="offer-head" id="offer-button-market-entry" type="button" aria-expanded="false" aria-controls="offer-body-market-entry"><span class="offer-head-copy"><span class="offer-title">Positionierung und Markteintritt</span><em class="offer-question">„Wie können wir ein bereits definiertes Angebot erfolgreich in einem neuen Markt oder bei einer neuen Zielgruppe etablieren?“</em><span class="offer-summary"><span aria-label="Laufzeit: circa 8 bis 10 Wochen">ca. 8–10 Wochen</span><span aria-label="Festpreis netto: 29.900 Euro">29.900 €</span></span></span><span class="offer-icon" aria-hidden="true">+</span></button></h4>
           <div class="offer-body" id="offer-body-market-entry" role="region" aria-labelledby="offer-button-market-entry" aria-hidden="true">
             <div class="offer-body-inner">
               <div class="offer-detail"><h5>Die Ausgangssituation</h5><p>Sie möchten ein neues Produkt oder eine neue Dienstleistung auf den Markt bringen. Vielleicht haben Sie eine innovative Lösung entwickelt, wissen aber noch nicht, wie Sie die richtigen Kunden erreichen. Oder Sie möchten mit einem bestehenden Angebot eine neue Zielgruppe erschließen. Dafür benötigen Sie eine überzeugende Positionierung und einen klaren Weg in den Markt.</p></div>
@@ -1092,45 +1096,45 @@
     <div class="call-reasons-grid">
       <article class="call-reason open">
         <div class="num">01</div>
-        <p class="call-reason-topic"><span>Umsatzpotenziale</span> <span>ausschöpfen</span></p>
-        <h3>„Wir haben viel Potenzial. Aber wir schöpfen es nicht aus.“</h3>
+        <p class="call-reason-topic">ZUSÄTZLICHE UMSATZPOTENZIALE ERSCHLIESSEN</p>
+        <h3>„Mit unseren bestehenden Produkten und Dienstleistungen müsste doch eigentlich noch mehr Geschäft möglich sein.“</h3>
         <button class="call-reason-toggle" type="button" aria-expanded="true" aria-controls="call-reason-body-1" aria-label="Grund 01 einklappen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-1"><p>Ich möchte verstehen, wie Ihr Unternehmen tatsächlich funktioniert. Deshalb komme ich zu Ihnen, spreche mit den Menschen, die das Geschäft kennen, und schaue mir die Dinge vor Ort an. Dabei interessiert mich besonders, was gut funktioniert, wo es hakt und was bisher vielleicht übersehen wurde. Denn manchmal steckt hinter einer vermeintlich klaren Aufgabenstellung eine ganz andere Herausforderung.</p></div>
+        <div class="call-reason-body" id="call-reason-body-1" aria-hidden="false"><p>Ich untersuche, welche zusätzlichen Geschäftsmöglichkeiten in Ihrem bestehenden Angebot stecken. Dabei betrachte ich Ihre Produkte und Dienstleistungen aus der Perspektive unterschiedlicher Kundengruppen. Häufig ergeben sich daraus neue Anwendungsmöglichkeiten oder Absatzchancen bei Kunden, die Sie bisher noch gar nicht im Blick hatten. Aus diesen Erkenntnissen entwickle ich konkrete Lösungen, um zusätzliche Umsätze zu erschließen.</p></div>
       </article>
-      <article class="call-reason">
+      <article class="call-reason open">
         <div class="num">02</div>
-        <p class="call-reason-topic"><span>Marktpositionierung</span> <span>schärfen</span></p>
-        <h3>„Unsere Produkte sind gut. Aber der Markt erkennt den Unterschied nicht.“</h3>
-        <button class="call-reason-toggle" type="button" aria-expanded="false" aria-controls="call-reason-body-2" aria-label="Grund 02 vollständig anzeigen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-2"><p>Ich arbeite heraus, was Ihr Angebot aus Kundensicht besonders macht, und entwickle daraus eine klare Positionierung, die Sie vom Wettbewerb unterscheidet.</p></div>
+        <p class="call-reason-topic">BESTANDSKUNDENGESCHÄFT AUSBAUEN</p>
+        <h3>„Wir haben gute Kunden. Aber machen wir auch genug Geschäft mit ihnen?“</h3>
+        <button class="call-reason-toggle" type="button" aria-expanded="true" aria-controls="call-reason-body-2" aria-label="Grund 02 einklappen"><span aria-hidden="true">+</span></button>
+        <div class="call-reason-body" id="call-reason-body-2" aria-hidden="false"><p>Ich untersuche, welche Bedürfnisse Ihrer bestehenden Kunden Sie heute bereits erfüllen und welche darüber hinaus bestehen. Dafür führe ich Gespräche mit den Verantwortlichen aus Marketing, Vertrieb und Kundensupport sowie idealerweise auch mit ausgewählten Kunden. Aus den unterschiedlichen Perspektiven identifiziere ich zusätzliche Geschäftsmöglichkeiten und entwickle konkrete Ansätze, wie Sie mit bestehenden oder neuen Angeboten Ihre Kundenbeziehungen vertiefen und Ihren Umsatz ausbauen können.</p></div>
       </article>
       <article class="call-reason">
         <div class="num">03</div>
-        <p class="call-reason-topic"><span>Marketingwirksamkeit</span> <span>steigern</span></p>
-        <h3>„Wir investieren viel in Marketing. Aber was bringt es uns eigentlich?“</h3>
+        <p class="call-reason-topic">MARKTPOSITIONIERUNG SCHÄRFEN</p>
+        <h3>„Unsere Produkte sind gut. Aber unsere Kunden erkennen den Unterschied zum Wettbewerb nicht.“</h3>
         <button class="call-reason-toggle" type="button" aria-expanded="false" aria-controls="call-reason-body-3" aria-label="Grund 03 vollständig anzeigen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-3"><p>Ich helfe Ihnen, Marketingmaßnahmen an Ihren Geschäftszielen auszurichten, Prioritäten zu setzen und die Zusammenarbeit zwischen Marketing, Vertrieb und Geschäftsführung wirksamer zu gestalten.</p></div>
+        <div class="call-reason-body" id="call-reason-body-3" aria-hidden="true"><p>Ich untersuche, worauf es Ihren Kunden bei der Kaufentscheidung tatsächlich ankommt und wie sie Ihr Angebot im Vergleich zum Wettbewerb beurteilen. Dabei hinterfrage ich auch, ob die Vorteile, die Sie selbst hervorheben, für Ihre Kunden kaufentscheidend sind. Daraus entwickle ich eine klare Positionierung, die den besonderen Nutzen Ihres Angebots aus Kundensicht herausstellt und Sie vom Wettbewerb unterscheidet.</p></div>
       </article>
       <article class="call-reason">
         <div class="num">04</div>
-        <p class="call-reason-topic"><span>Wachstumsstrategien</span> <span>entwickeln</span></p>
-        <h3>„Wir wollen wachsen oder etwas Neues aufbauen. Aber uns fehlt eine klare Richtung.“</h3>
+        <p class="call-reason-topic">MARKE WEITERENTWICKELN</p>
+        <h3>„Unser Unternehmen hat sich in den vergangenen Jahren deutlich weiterentwickelt. Unsere Marke irgendwie nicht.“</h3>
         <button class="call-reason-toggle" type="button" aria-expanded="false" aria-controls="call-reason-body-4" aria-label="Grund 04 vollständig anzeigen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-4"><p>Ich entwickle passende Strategien für neue Angebote, Zielgruppen und Märkte und unterstütze Sie dabei, den richtigen Weg in den Markt zu finden.</p></div>
+        <div class="call-reason-body" id="call-reason-body-4" aria-hidden="true"><p>Ich untersuche, wofür Ihre Marke heute aus Sicht Ihrer Kunden steht und inwieweit dieses Bild noch zu Ihrem Unternehmen und seinen Zukunftsplänen passt. Auf dieser Grundlage erarbeite ich konkrete Empfehlungen, was Ihre Marke künftig auszeichnen soll und wo Veränderungsbedarf besteht. Diese stimme ich mit Ihnen ab und entwickle daraus eine strategische Leitidee, die unternehmerischen Entscheidungen Orientierung gibt und die Grundlage für die Weiterentwicklung Ihrer Marke bildet.</p></div>
       </article>
       <article class="call-reason">
         <div class="num">05</div>
-        <p class="call-reason-topic"><span>Umsetzung</span> <span>sicherstellen</span></p>
-        <h3>„Wir wissen, was wir erreichen wollen. Aber die Umsetzung hakt irgendwie.“</h3>
+        <p class="call-reason-topic">AUS EINER INNOVATION EIN GESCHÄFT ENTWICKELN</p>
+        <h3>„Wir haben eine innovative Technologie entwickelt. Aber wie machen wir daraus ein Angebot, für das Kunden bereit sind zu bezahlen?“</h3>
         <button class="call-reason-toggle" type="button" aria-expanded="false" aria-controls="call-reason-body-5" aria-label="Grund 05 vollständig anzeigen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-5"><p>Ich identifiziere Hindernisse, schaffe klare Prioritäten und Verantwortlichkeiten und führe unterschiedliche Perspektiven zusammen. Bei Bedarf übernehme ich auch die operative Steuerung der Umsetzung.</p></div>
+        <div class="call-reason-body" id="call-reason-body-5" aria-hidden="true"><p>Ich untersuche, für welche Kundengruppen Ihre Technologie ein relevantes Problem löst, wie diese Kunden bislang damit umgehen und was ihnen eine Verbesserung wert ist. Auf dieser Grundlage entwickle ich konkrete Anwendungsfälle und ein marktfähiges Angebot mit einem klaren Kundennutzen. Dabei berücksichtige ich auch, welche Geschäftsmöglichkeiten für Sie wirtschaftlich besonders attraktiv sind.</p></div>
       </article>
       <article class="call-reason">
         <div class="num">06</div>
-        <p class="call-reason-topic"><span>Bestandskundengeschäft</span> <span>ausbauen</span></p>
-        <h3>„Wir haben gute Kunden. Aber machen wir auch genug Geschäft mit ihnen?“</h3>
+        <p class="call-reason-topic">WACHSTUMSCHANCEN BEWERTEN UND PRIORISIEREN</p>
+        <h3>„Wir sehen verschiedene Möglichkeiten zu wachsen. Aber welche davon ist für uns die richtige?“</h3>
         <button class="call-reason-toggle" type="button" aria-expanded="false" aria-controls="call-reason-body-6" aria-label="Grund 06 vollständig anzeigen"><span aria-hidden="true">+</span></button>
-        <div class="call-reason-body" id="call-reason-body-6"><p>Ich erkenne zusätzliche Bedürfnisse und Geschäftsmöglichkeiten bei bestehenden Kunden und entwickle passende Angebote, um Kundenbeziehungen auszubauen und zusätzliche Umsätze zu erschließen.</p></div>
+        <div class="call-reason-body" id="call-reason-body-6" aria-hidden="true"><p>Ich untersuche, welche Wachstumschancen sich für Ihr Unternehmen durch neue Angebote, Zielgruppen oder Märkte ergeben. Dabei berücksichtige ich die Bedürfnisse potenzieller Kunden, das Wettbewerbsumfeld und die besonderen Stärken Ihres Unternehmens. Daraus entwickle ich eine Wachstumsstrategie mit klaren Empfehlungen, welche Geschäftschancen Sie mit welcher Priorität verfolgen sollten und wie Sie diese erschließen können.</p></div>
       </article>
     </div>
   </div>
@@ -1160,7 +1164,7 @@
 <section class="trust reveal">
   <div class="wrap">
     <div class="trust-photo">
-      <img src="images/2026_BODO-7416_Ausschnitt-800.jpeg" sizes="(max-width: 880px) 280px, 360px" width="800" height="1144" alt="Bodo Schiefer" loading="lazy" decoding="async">
+      <img src="images/2026_BODO-7455_Ausschnitt-800.jpeg" sizes="(max-width: 880px) 280px, 360px" width="800" height="1144" alt="Bodo Schiefer" loading="lazy" decoding="async">
     </div>
     <div>
       <img class="logo-round" src="images/favicon-bodo-schiefer.png" alt="Bodo Schiefer Siegel">
@@ -1436,7 +1440,7 @@
     sync();
   })();
 
-  /* ---------- CALL REASONS (MOBILE) ---------- */
+  /* ---------- CALL REASONS ---------- */
   (function(){
     var reasons=document.querySelectorAll('#anrufen .call-reason');
     if(!reasons.length)return;
@@ -1449,26 +1453,33 @@
       button.setAttribute('aria-expanded',String(open));
       button.setAttribute('aria-label',open?'Grund '+number+' einklappen':'Grund '+number+' vollständig anzeigen');
       body.setAttribute('aria-hidden',String(!open));
-      body.style.maxHeight=mobile.matches?(open?(body.scrollHeight+'px'):'0px'):'';
+      body.style.maxHeight=open?(body.scrollHeight+'px'):'0px';
     }
     function sync(){
-      reasons.forEach(function(reason,index){setReason(reason,mobile.matches?index===0:true);});
+      reasons.forEach(function(reason,index){setReason(reason,mobile.matches?false:index<2);});
+    }
+    function setDesktopPair(reason,open){
+      var index=Array.prototype.indexOf.call(reasons,reason);
+      var pairStart=index-(index%2);
+      setReason(reasons[pairStart],open);
+      setReason(reasons[pairStart+1],open);
     }
     reasons.forEach(function(reason){
       reason.querySelector('.call-reason-toggle').addEventListener('click',function(){
-        if(!mobile.matches)return;
         var willOpen=!reason.classList.contains('open');
-        reasons.forEach(function(other){setReason(other,other===reason&&willOpen);});
+        if(mobile.matches){
+          reasons.forEach(function(other){setReason(other,other===reason&&willOpen);});
+        }else{
+          setDesktopPair(reason,willOpen);
+        }
       });
     });
     mobile.addEventListener('change',sync);
-    function fitOpenReason(){
-      if(!mobile.matches)return;
-      var open=document.querySelector('#anrufen .call-reason.open');
-      if(open)setReason(open,true);
+    function fitOpenReasons(){
+      reasons.forEach(function(reason){if(reason.classList.contains('open'))setReason(reason,true);});
     }
-    window.addEventListener('resize',fitOpenReason);
-    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitOpenReason);
+    window.addEventListener('resize',fitOpenReasons);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitOpenReasons);
     sync();
   })();
 
