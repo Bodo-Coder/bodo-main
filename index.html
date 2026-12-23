@@ -158,7 +158,6 @@
   .proof-ticker-track{display:flex;width:max-content;will-change:transform;animation:proof-ticker-scroll 43.9s linear infinite}
   .proof-ticker-group{display:flex;align-items:center;flex:none}
   .proof-ticker-item{display:inline-flex;align-items:center;gap:.7rem;min-height:84px;padding:0 1.7rem;white-space:nowrap}
-  .proof-ticker-group:first-child .proof-ticker-item:first-child{padding-left:clamp(1.5rem,5vw,5rem)}
   .proof-ticker-quote{font-family:var(--serif);font-size:clamp(1.03rem,1.45vw,1.22rem);font-weight:500;color:var(--blue)}
   .proof-ticker-source{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
   .proof-ticker-dot{width:7px;height:7px;flex:none;border-radius:50%;background:var(--accent)}
@@ -174,7 +173,6 @@
     .proof-ticker-track{width:max-content;animation:none}
     .proof-ticker-group[aria-hidden="true"]{display:none}
     .proof-ticker-item{width:min(82vw,340px);min-height:104px;padding:18px 16px;white-space:normal;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;scroll-snap-align:start}
-    .proof-ticker-group:first-child .proof-ticker-item:first-child{padding-left:16px}
     .proof-ticker-quote{font-size:1.08rem;line-height:1.25}
     .proof-ticker-source{font-size:.64rem}
     .proof-ticker-dot{width:1px;height:54px;border-radius:0;background:var(--line)}
@@ -454,7 +452,7 @@
   .tcar-view{overflow:hidden;border-radius:20px}
   .tcar-track{display:flex;transition:transform .5s cubic-bezier(.4,0,.2,1)}
   .tcar-slide{min-width:100%}
-  .tcar-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:56px 60px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+  .tcar-card{height:100%;background:#fff;border:1px solid var(--line);border-radius:20px;padding:56px 60px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
   .tcar-card .q{font-family:var(--serif);font-weight:400;font-size:clamp(1.25rem,2.1vw,1.6rem);line-height:1.42;color:var(--ink)}
   .tcar-card .q .highlight{color:var(--blue)}
   .tcar-card .q::before{content:"\201C";font-family:var(--serif);font-size:6rem;color:var(--accent);line-height:0;vertical-align:-.525em;margin-right:6px}
@@ -644,6 +642,7 @@
     <div class="proof-ticker-track" id="proofTickerTrack">
       <div class="proof-ticker-group">
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Bodo ist ein leidenschaftlicher Lösungsfinder.“</span><span class="proof-ticker-source">Volvo</span></div><span class="proof-ticker-dot" aria-hidden="true"></span>
+        <div class="proof-ticker-item" data-ticker-person="klaus-finken"><span class="proof-ticker-quote">„Durch Bodos Know-how in Marketingtransformation konnten wir namhafte Unternehmen begeistern.“</span><span class="proof-ticker-source">snoopstar</span></div><span class="proof-ticker-dot" aria-hidden="true"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Er verbindet strategisches Verständnis mit operativer Klarheit.“</span><span class="proof-ticker-source">O2 Business</span></div><span class="proof-ticker-dot" aria-hidden="true"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Bodo durchdringt komplexe Zusammenhänge schnell und schafft klare Orientierung.“</span><span class="proof-ticker-source">Haufe Akademie</span></div><span class="proof-ticker-dot" aria-hidden="true"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Die von ihm verantworteten Maßnahmen führten zu nachweisbarem Wachstum.“</span><span class="proof-ticker-source">snoopstar</span></div><span class="proof-ticker-dot" aria-hidden="true"></span>
@@ -651,6 +650,7 @@
       </div>
       <div class="proof-ticker-group" aria-hidden="true">
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Bodo ist ein leidenschaftlicher Lösungsfinder.“</span><span class="proof-ticker-source">Volvo</span></div><span class="proof-ticker-dot"></span>
+        <div class="proof-ticker-item" data-ticker-person="klaus-finken"><span class="proof-ticker-quote">„Durch Bodos Know-how in Marketingtransformation konnten wir namhafte Unternehmen begeistern.“</span><span class="proof-ticker-source">snoopstar</span></div><span class="proof-ticker-dot"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Er verbindet strategisches Verständnis mit operativer Klarheit.“</span><span class="proof-ticker-source">O2 Business</span></div><span class="proof-ticker-dot"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Bodo durchdringt komplexe Zusammenhänge schnell und schafft klare Orientierung.“</span><span class="proof-ticker-source">Haufe Akademie</span></div><span class="proof-ticker-dot"></span>
         <div class="proof-ticker-item"><span class="proof-ticker-quote">„Die von ihm verantworteten Maßnahmen führten zu nachweisbarem Wachstum.“</span><span class="proof-ticker-source">snoopstar</span></div><span class="proof-ticker-dot"></span>
@@ -734,6 +734,11 @@
             <div><p class="q">Bodo verfügt über ein außergewöhnlich gutes Verständnis dafür, wie Marken, Marketing und Customer Experience zusammenwirken müssen, um messbare Wirkung zu entfalten. <span class="highlight">Die von ihm verantworteten Maßnahmen führten zu nachweisbarem Wachstum.</span></p>
             </div>
             <div class="tcar-side"><img src="images/Logo%20snoopstar%20f%C3%BCr%20Kundenzitat%202.png" alt="snoopstar"><strong>Stefan W. Herzberg</strong><span>Aufsichtsratsvorsitzender, snoopstar</span></div>
+          </div></div>
+          <div class="tcar-slide"><div class="tcar-card">
+            <div><p class="q"><span class="highlight">Bodos exzellentes Know-how in Marketingtransformation hat es uns ermöglicht, namhafte Unternehmen zu begeistern.</span> Wir danken Bodo sehr herzlich für seine Pionierarbeit sowie seine unschätzbare Auf- und Ausbauarbeit.</p>
+            </div>
+            <div class="tcar-side"><img src="images/Logo%20snoopstar%20f%C3%BCr%20Kundenzitat%202.png" alt="snoopstar"><strong>Klaus Finken</strong><span>Mitgründer und geschäftsführender Gesellschafter, snoopstar</span></div>
           </div></div>
           <div class="tcar-slide"><div class="tcar-card">
             <div><p class="q">Bodo ist nicht nur ein hochmotivierter, zuverlässiger und kooperativer Geschäftspartner, sondern auch ein <span class="highlight">leidenschaftlicher Lösungsfinder.</span> Mit seiner dynamischen Art schafft er eine Atmosphäre des Vertrauens und der Inspiration.</p>
@@ -1737,6 +1742,17 @@
     var ticker=document.querySelector('.proof-ticker');
     if(!ticker)return;
     var toggle=ticker.querySelector('.proof-ticker-toggle');
+    var track=ticker.querySelector('.proof-ticker-track');
+    var groups=ticker.querySelectorAll('.proof-ticker-group');
+    function syncTickerSpeed(){
+      var added=groups[0].querySelector('[data-ticker-person="klaus-finken"]');
+      var width=groups[0].getBoundingClientRect().width;
+      var oldWidth=width-added.getBoundingClientRect().width-added.nextElementSibling.getBoundingClientRect().width;
+      if(oldWidth>0)track.style.animationDuration=(43.9*width/oldWidth)+'s';
+    }
+    window.addEventListener('resize',syncTickerSpeed);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(syncTickerSpeed);
+    syncTickerSpeed();
     toggle.addEventListener('click',function(){
       var paused=ticker.classList.toggle('is-paused');
       toggle.setAttribute('aria-pressed',String(paused));
